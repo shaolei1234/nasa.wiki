@@ -1,1 +1,1 @@
-Welcome to the nasa wiki!
+https://www.astronomie-in-deutschland.de/astronomie-fuer-alle
